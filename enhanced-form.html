@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>week2 assignment</title>
+    <style>
+        table, tr, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+            text-align: left;
+            }
+
+    </style>
+    
+</head>
+<body>
+    <header>        
+        <h1>Enhancing HTML5 Content & Mastering Forms</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#media">Media</a></li>
+            <li><a href="#Lists">Lists</a></li> 
+            <li><a href="#table-section">Tables</a></li>  
+            <li><a href="#forms">Forms</a></li>          
+        </ul>
+    </nav>
+    <main>
+        <section id="home">
+            <h2>Home Section</h2>
+            <p>This exercise focuses on elevating your HTML5 skills by working with advanced content<br>
+                elements and mastering the creation, structure, and validation of web forms. I will <br>
+                practice using lists, tables, and media to enrich page content, and then dive deep  <br>
+                into building dynamic, user-friendly forms powered by native HTML5 features.</p>
+        </section id="media">
+        <!--Images-->
+        <section>
+            <img src="pexels-aperture-32942828.jpg" alt="Picture of a guy taking a picture"
+            style="width: 300px; height: 200px;">
+            <p>This is a picture of a guy taking a picture</p>
+        </section>
+        <!--Audio-->
+            <audio controls autoplay muted>
+                <source src="intensity-by-audio-club-343637.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio><br>
+            <p>This is a music audio</p>
+        <!--Video-->
+            <video width="320" height="240" controls>
+                <source src="mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video><br>
+            <p>This is a short video</p>
+        </section>
+        
+        <!-- Lists -->
+        <section id="Lists">
+            <h2>Lists Section</h2>
+            <ol>
+            <p>Below are the ordered list of several programing languages</p>
+                <li>Python</li>
+                <li>R programing</li>
+                <li>C++</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+            </ol>
+        </section>
+        <!--Tables-->
+    
+         <section id = "table-section">
+            
+      
+                <table>
+                    <caption>Common Image Formats</caption>
+                    <tr>
+                        <th>Company</th>
+                        <th>Contact</th>
+                        <th>Country</th>
+                    </tr>
+                    <tr>
+                        <td>Alfreds Futterkiste</td>
+                        <td>Maria Anders</td>
+                        <td>Germany</td>
+                    </tr>
+                    <tr>
+                        <td>Centro comercial Moctezuma</td>
+                        <td>Francisco Chang</td>
+                        <td>Mexico</td>
+                    </tr>
+                    <tr>
+                        <td>Ernst Handel</td>
+                        <td>Roland Mendel</td>
+                        <td>Austria</td>
+                    </tr>
+                     <tr>
+                        <td>Island Trading</td>
+                        <td>Helen Bennett</td>
+                        <td>United Kingdom</td>
+                    </tr>
+                     <tr>
+                        <td>Laughing Bacchus Winecellars</td>
+                        <td>Yoshi Tannamuri</td>
+                        <td>Canada</td>
+                    </tr>
+                     <tr>
+                        <td>Magazzini Alimentari Riuniti</td>
+                        <td>Giovanni Rovelli</td>
+                        <td>Italy</td>
+                </table> 
+            <!-- HTML Forms-->
+            <section id = "forms"> 
+                <h2>Contact Form</h2>
+                <form action="#" method="post">
+                    <select name="country">
+                        <option value="us">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="ke">Kenya</option>
+                        <option value="ca">Canada</option>
+                        <option value="au">Australia</option>
+                        <option value="in">India</option>
+                        <option value="jp">Japan</option>
+                        <option value="fr">France</option>
+                        <option value="de">Germany</option>
+                        <option value="it">Italy</option>
+                        <option value="es">Spain</option>
+                        <option value="cn">China</option>
+                        <option value="br">Brazil</option>
+                        <option value="za">South Africa</option>
+                        <option value="ru">Russia</option>
+                        <option value="mx">Mexico</option>
+                        <option value="kr">South Korea</option>
+                        <option value="nl">Netherlands</option>
+                        <option value="se">Sweden</option>
+                        <option value="no">Norway</option>
+                        <option value="fi">Finland</option>
+                        <option value="dk">Denmark</option>
+                        <option value="pl">Poland</option>
+                        <option value="tr">Turkey</option>
+                        <option value="ae">United Arab Emirates</option>
+                        <option value="sg">Singapore</option>   
+                    </select> <br>
+                    <label for="subject">Subject:</label>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <br>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="name@example.com">
+                    <br>
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="tel" type="tel" autocomplete="tel">
+                    <br>
+                    <label for="task no">Task No</label>
+                    <input id="task no" name="taskno" type="text" value="Tsk0445" readonly>
+                    <br>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    <br>
+                    <button type="submit">Submit</button>
+                    
+                </form>
+    </main>
+    <footer>
+        <p>&copy; 2025. all rights reserved</p>
+    </footer>
+    
+</body>
+</html>
